@@ -8,7 +8,7 @@ Project Link: https://personalitypredictionfromsocialmedia.netlify.app/
 - Python, Pandas, NLTK
 - Sentence-Transformers (BERT embeddings), XGBoost, SMOTE
 - Django, SQL (SQLite), HTML, CSS
-- Streamlit
+- Streamlit.
 
 ## Project Structure
 - cleaning.py: cleans and preprocesses the text data
